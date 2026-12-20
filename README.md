@@ -1,7 +1,11 @@
 <p align="center">
   <img src="banner.svg" alt="Python CLI Task Manager banner" width="100%">
 </p>
-
+<p align="center">
+  <a href="https://muazzam7-coder.github.io/python-cli-task-manager/">
+    <img src="https://img.shields.io/badge/Live%20Preview-Open%20Website-7057e8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Preview">
+  </a>
+</p>
 # Python CLI Task Manager
 
 ## Project Title and Overview
